@@ -291,7 +291,7 @@ export default {
     items: [
       ["What should I wear?", "Elegant destination wedding attire. See the Dress Code page for more guidance.", [], "dressCode"],
       ["Can I bring my kids or a plus one?", "We kindly ask that only the guests named on your invitation attend, including plus ones.\n\nWhile we absolutely love the children in our lives, our wedding will be an adults-only celebration so our guests can relax and fully enjoy the occasion.\n\nProfessional babysitting services may be available for guests traveling with children. Guests who choose to use these services would cover the cost. If you’re interested or have any concerns, please reach out to us directly so we can discuss availability and arrangements."],
-      ["When should I RSVP by?", "Please RSVP by January 15, 2027."],
+      ["When should I RSVP by?", "Please RSVP by February 15, 2027."],
       ["Where should I stay?", "We recommend Hotel Calipolis, ME Sitges Terramar, Eurostars Sitges, and MiM Sitges. Calipolis is our main recommendation, with 5% off using code BODAYMIEL and a confirmed wedding shuttle pickup. See Travel & Stay for booking links, details, and the map."],
       ["How do I get to the venue?", "We’ll provide wedding-day transportation to Xalet del Nin, with a confirmed pickup at Hotel Calipolis. A pickup at ME Sitges Terramar may also be included; this is still to be confirmed. Guests staying nearby are welcome to board at Calipolis. We’ll share the final route, pickup times, and meeting points closer to the wedding. Return transportation details are still to be confirmed."],
       ["Do I need to rent a car?", "If you’re staying in Sitges, you probably won’t need one. The town center is very walkable, taxis are available for local trips, and the train is a convenient option for visiting Barcelona. We’ll also provide wedding-day transportation, with a confirmed pickup at Hotel Calipolis.\n\nParking in Sitges can be limited and expensive. We advise budgeting around €25 or more per day for hotel parking, though rates vary by hotel.\n\nA rental car may be useful if you plan to explore other towns or the surrounding area during your stay. Barcelona Airport is a convenient place to pick one up. Otherwise, we recommend skipping the rental car."],
@@ -312,7 +312,7 @@ export default {
     dietaryOther: "Other",
     title: 'RSVP',
     intro: "Enter your invitation email or use your fallback code to view and edit your household RSVP.",
-    deadlineDate: "January 15, 2027",
+    deadlineDate: "February 15, 2027",
     deadline: 'RSVP deadline',
     emailLabel: 'Enter the email address where you received your invitation',
     emailPlaceholder: 'name@example.com',

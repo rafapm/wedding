@@ -22,7 +22,7 @@ export const weddingConfig = {
     heroVideoClipEndSeconds: 4,
   },
   rsvp: {
-    deadline: 'January 15, 2027',
+    deadline: 'February 15, 2027',
   },
   contact: {
     couple: [

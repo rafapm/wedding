@@ -291,7 +291,7 @@ export default {
     items: [
       ["¿Qué debo usar?", "Vestimenta elegante de boda de destino. Consulta la página de Código de Vestimenta.", [], "dressCode"],
       ["¿Puedo llevar niños o acompañante?", "Les pedimos de favor que asistan únicamente las personas cuyos nombres aparecen en la invitación, incluidos los acompañantes.\n\nAunque queremos muchísimo a los niños que forman parte de nuestras vidas, nuestra boda será una celebración solo para adultos para que nuestros invitados puedan relajarse y disfrutar plenamente de la ocasión.\n\nEs posible que haya servicios profesionales de cuidado de niños para quienes viajen con sus hijos. El costo correría por cuenta de los invitados que decidan utilizarlos. Si les interesa esta opción o tienen alguna inquietud, por favor comuníquense directamente con nosotros para consultar la disponibilidad y los detalles."],
-      ["¿Para cuándo debo responder?", "Por favor, confirmen su asistencia a más tardar el 15 de enero de 2027."],
+      ["¿Para cuándo debo responder?", "Por favor, confirmen su asistencia a más tardar el 15 de febrero de 2027."],
       ["¿Dónde me hospedo?", "Recomendamos Hotel Calipolis, ME Sitges Terramar, Eurostars Sitges y MiM Sitges. Calipolis es nuestra principal recomendación, con un 5% de descuento usando el código BODAYMIEL y una parada confirmada del transporte de la boda. Consulten Viaje y Hospedaje para ver enlaces de reserva, detalles y el mapa."],
       ["¿Cómo llego al venue?", "Ofreceremos transporte a Xalet del Nin el día de la boda, con una parada confirmada en Hotel Calipolis. También podría incluirse una parada en ME Sitges Terramar; aún está por confirmar. Quienes se hospeden cerca podrán abordar en Calipolis. Compartiremos la ruta final, los horarios y los puntos de encuentro más cerca de la boda. Los detalles del transporte de regreso aún están por confirmar."],
       ["¿Necesito rentar un auto?", "Si se hospedan en Sitges, probablemente no lo necesiten. Es muy fácil recorrer el centro a pie, hay taxis disponibles para trayectos locales y el tren es una opción práctica para visitar Barcelona. También ofreceremos transporte el día de la boda, con una parada de recogida confirmada en el Hotel Calipolis.\n\nEstacionarse en Sitges puede ser complicado y costoso. Recomendamos presupuestar alrededor de €25 o más al día para el estacionamiento del hotel, aunque las tarifas varían según el hotel.\n\nRentar un auto puede ser útil si planean visitar otros pueblos o explorar los alrededores durante su estancia. El Aeropuerto de Barcelona es un lugar práctico para recogerlo. De lo contrario, recomendamos no rentar auto."],
@@ -312,7 +312,7 @@ export default {
     dietaryOther: "Otro",
     title: 'RSVP',
     intro: "Ingresa el correo de tu invitación o usa tu código alternativo para ver y editar la confirmación de asistencia de tu grupo.",
-    deadlineDate: "15 de enero de 2027",
+    deadlineDate: "15 de febrero de 2027",
     deadline: 'Fecha límite RSVP',
     emailLabel: 'Ingresa el correo donde recibiste tu invitación',
     emailPlaceholder: 'nombre@ejemplo.com',

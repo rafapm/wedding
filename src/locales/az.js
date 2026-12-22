@@ -292,7 +292,7 @@ export default {
     items: [
       ["Nə geyinməliyəm?", "Zərif və tədbirə uyğun toy geyimi. Əlavə məlumat üçün Geyim Kodu səhifəsinə baxın.", [], "dressCode"],
       ["Uşaqlarımı və ya əlavə qonaq gətirə bilərəm?", "Xahiş edirik yalnız dəvətnamənizdə adı qeyd olunan qonaqlar, o cümlədən adı göstərilən əlavə qonaqlar iştirak etsinlər.\n\nHəyatımızdakı uşaqları çox sevsək də, qonaqlarımızın rahatlayıb bu xüsusi gündən tam zövq ala bilməsi üçün toyumuz yalnız böyüklər üçün nəzərdə tutulan bir şənlik olacaq.\n\nUşaqları ilə səyahət edən qonaqlar üçün peşəkar dayə xidmətləri mövcud ola bilər. Bu xidmətlərdən istifadə etməyi seçən qonaqlar xərcləri özləri qarşılayacaqlar. Əgər bu seçimlə maraqlanırsınızsa və ya hər hansı narahatlığınız varsa, mövcud imkanları və təşkilati detalları müzakirə etmək üçün bizimlə birbaşa əlaqə saxlayın."],
-      ["RSVP nə vaxta qədərdir?", "Zəhmət olmasa, iştirakınızı 15 yanvar 2027-ci il tarixinədək təsdiqləyin."],
+      ["RSVP nə vaxta qədərdir?", "Zəhmət olmasa, iştirakınızı 15 fevral 2027-ci il tarixinədək təsdiqləyin."],
       ["Harada qalmalıyam?", "Hotel Calipolis, ME Sitges Terramar, Eurostars Sitges və MiM Sitgesi tövsiyə edirik. Əsas tövsiyəmiz Calipolisdir: BODAYMIEL kodu ilə 5% endirim və təsdiqlənmiş toy avtobusu dayanacağı. Rezervasiya linkləri, detallar və xəritə üçün Səyahət səhifəsinə baxın."],
       ["Məkana necə gedim?", "Toy günü Xalet del Ninə nəqliyyat təmin edəcəyik. Hotel Calipolisdə dayanacaq artıq təsdiqlənib. ME Sitges Terramarda da dayanacaq ola bilər; bu hələ təsdiqlənməyib. Yaxınlıqda qalan qonaqlar Calipolisdən avtobusa minə bilərlər. Son marşrutu, saatları və görüş yerlərini toya yaxın paylaşacağıq. Geri dönüş nəqliyyatının detalları hələ təsdiqlənməyib."],
       ["Avtomobil icarəyə götürməliyəm?", "Sitgesdə qalacaqsınızsa, yəqin ki, avtomobilə ehtiyacınız olmayacaq. Şəhər mərkəzini piyada gəzmək rahatdır, yerli səfərlər üçün taksilər mövcuddur və Barselonaya getmək üçün qatar əlverişli seçimdir. Toy günü nəqliyyat da təşkil edəcəyik; Hotel Calipolisdə avtobusa minmə dayanacağı təsdiqlənib.\n\nSitgesdə parkinq yerləri məhdud və bahalı ola bilər. Otel parkinqi üçün gündə təxminən 25 avro və ya daha çox büdcə ayırmağı tövsiyə edirik, lakin qiymətlər oteldən asılı olaraq dəyişir.\n\nQaldığınız müddətdə başqa şəhərləri və ya ətraf əraziləri gəzməyi planlaşdırırsınızsa, avtomobil icarəsi faydalı ola bilər. Avtomobili Barselona Hava Limanından götürmək rahat seçimdir. Əks halda, avtomobil icarəyə götürməməyi tövsiyə edirik."],
@@ -313,7 +313,7 @@ export default {
     dietaryOther: "Digər",
     title: 'RSVP',
     intro: "Dəvətnamənizin e-poçt ünvanını daxil edin və ya alternativ koddan istifadə edərək qrupunuzun RSVP cavabını görün və yeniləyin.",
-    deadlineDate: "15 yanvar 2027",
+    deadlineDate: "15 fevral 2027",
     deadline: 'RSVP son tarixi',
     emailLabel: 'Dəvətnaməni aldığınız e-poçt ünvanını daxil edin',
     emailPlaceholder: 'ad@example.com',
